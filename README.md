@@ -149,10 +149,8 @@ Generated databases, virtual environments, Node dependencies, caches, logs, and 
 
 ### Clone
 
-Replace the placeholder URL after creating the public repository:
-
 ```bash
-git clone https://github.com/<your-username>/stock-fund-data-platform.git
+git clone https://github.com/Michaelyou531/stock-fund-data-platform.git
 cd stock-fund-data-platform
 ```
 
