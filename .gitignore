@@ -1,0 +1,64 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and bytecode
+venv/
+.venv/
+.venv_verify/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+
+# Python tooling caches and build outputs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Database runtime files
+stock_system.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Logs and generated data
+logs/
+*.log
+data/raw/
+data/processed/
+data/exports/
+
+# Frontend dependencies, caches, and build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+.eslintcache
+*.tsbuildinfo
+
+# IDE and operating-system metadata
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini
